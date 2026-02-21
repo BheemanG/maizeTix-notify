@@ -1,0 +1,1 @@
+Script that notifies me (through Discord Webhook) whenever the lowest price for a ticket changes as listed on MaizeTix.
